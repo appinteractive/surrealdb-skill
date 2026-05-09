@@ -1,0 +1,58 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cursor/
+.zed/
+
+# Claude / AI tooling
+.claude/
+.claude.local/
+CLAUDE.local.md
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# SurrealDB local data / dumps
+*.db
+*.surreal
+data/
+surreal-data/
+*.dump
+
+# Node (if examples ever pull in JS deps)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Rust (if examples ever pull in Rust deps)
+target/
+Cargo.lock
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build / temp
+dist/
+build/
+tmp/
+.tmp/
