@@ -1,5 +1,5 @@
 ---
-name: SurrealDB Expert
+name: surrealdb-expert
 description: >-
   This skill should be used when the user asks to "write SurrealQL", "create a SurrealDB schema",
   "define SurrealDB tables", "model data in SurrealDB", "set up SurrealDB relations", "query a graph
